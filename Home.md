@@ -15,7 +15,7 @@ Here's what we have planned for a basic full-featured program.
     - ☐ Add new themes
         - ☐ Via Git
         - ☐ Via Zip file
-    - ☐ Include a default theme
+    - ☑ Include a default theme
     - ☐ Edit theme options (eg change theme)
 - ☐ Writing
     - ☐ Modify page properties (eg Tags and Archetypes)
