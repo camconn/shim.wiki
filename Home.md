@@ -8,7 +8,7 @@ Here's what we have planned for a basic full-featured program.
     - ☑ Edit posts (`/edit/POSTID`)
     - ☑ Delete posts (`/delete/POSTID`)
     - ☐ Admin panel (sort of in progress) (`/admin/`)
-    - ☐ Login Support
+    - ☐ [PARTIAL] Login Support
     - ☐ First Run Wizard
     - ☑ Basic site configuration panel (`/config/`)
 - ☐ Themes
@@ -16,25 +16,26 @@ Here's what we have planned for a basic full-featured program.
         - ☐ Via Git
         - ☐ Via Zip file
     - ☑ Include a default theme
-    - ☐ Edit theme options (eg change theme)
+    - ☑ Change Themes
 - ☐ Writing
-    - ☐ Modify page properties (eg Tags and Archetypes)
-    - ☐ Add tag support
-    - ☐ Add page preview
+    - ☐ [PARTIAL] Modify page properties (including Taxonomies and Archetypes)
+    - ☐ Add taxonomy support
+    - ☑ Add page preview
 - ☐ Media
     - ☐ Manage content and find media that is orphaned
+        - ☐ Clean orphaned media
     - ☐ Drag + Drop support for writing posts
-- ☐ Tags
-    - ☐ Add/remove tags
-    - ☐ View all tags and their associated posts
+- ☐ Taxonomies
+    - ☐ Add/remove taxonomies
+    - ☐ View all taxonomies and their associated posts
 - ☐ Back-end
     - ☐ Hard code less stuff
-    - ☐ Tags, Archetypes, and Layouts (oh my!)
+    - ☐ Taxonomies, Archetypes, and Layouts (oh my!)
     - ☐ Support for Piwik (and maybe Google Analytics)
     - ☐ Move code into sub packages (modularization)
     - ☐ Support multiple sites
-    - ☐ Teach Shim about Archetypes
+    - ☐ Teach Shim about Archetypes and Taxonomies
 - ☐ UI
-    - ☐ Make CSS pretty and not as ugly as sin
+    - ☐ [PARTIAL] Make CSS pretty and not as ugly as sin
     - ☐ Be HTML5 compliant
     - ☐ Support mobile
