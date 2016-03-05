@@ -8,7 +8,7 @@ Here's what we have planned for a basic full-featured program.
     - ☑ Edit posts (`/edit/POSTID`)
     - ☑ Delete posts (`/delete/POSTID`)
     - ☑ Admin panel (`/admin/`)
-    - ☐ [PARTIAL/BROKEN] Login Support
+    - ☐ [PARTIAL] Login Support (default user:password is `root:hunter2`)
     - ☐ First Run Wizard
     - ☑ Basic site configuration panel (`/config/`)
 - ☐ Themes
@@ -18,8 +18,8 @@ Here's what we have planned for a basic full-featured program.
     - ☑ Include a default theme
     - ☑ Change Themes
 - ☐ Writing
-    - ☐ [PARTIAL] Modify page properties (including Taxonomies and Archetypes)
-    - ☐ Add taxonomy support
+    - ☐ [PARTIAL] Modify page properties (including <s>Taxonomies</s> and Archetypes)
+    - ☑ Add taxonomy support
     - ☑ Add page preview
 - ☐ Media
     - ☐ Manage content and find media that is orphaned
@@ -31,8 +31,8 @@ Here's what we have planned for a basic full-featured program.
 - ☐ Back-end
     - ☐ Taxonomies, Archetypes, and Layouts (oh my!)
     - ☐ Support for Piwik (and maybe Google Analytics)
-    - ☐ Support multiple sites
-    - ☐ [PARTIAL] each Shim about Archetypes and Taxonomies
+    - ☐ [PARTIAL] Support multiple sites
+    - ☐ [PARTIAL] each Shim about Archetypes and <s>Taxonomies</s>
 - ☐ UI
     - ☐ [PARTIAL] Make CSS pretty and not as ugly as sin
     - ☐ Be HTML5 compliant (not tested)
