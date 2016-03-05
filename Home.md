@@ -31,7 +31,7 @@ Here's what we have planned for a basic full-featured program.
 - ☐ Back-end
     - ☐ Taxonomies, Archetypes, and Layouts (oh my!)
     - ☐ Support for Piwik (and maybe Google Analytics)
-    - ☐ [PARTIAL] Support multiple sites
+    - ☑ Support multiple sites
     - ☐ [PARTIAL] each Shim about Archetypes and <s>Taxonomies</s>
 - ☐ UI
     - ☐ [PARTIAL] Make CSS pretty and not as ugly as sin
