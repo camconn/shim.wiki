@@ -21,9 +21,11 @@ Here's what we have planned for a basic full-featured program.
     - ☐ [PARTIAL] Modify page properties (including <s>Taxonomies</s> and Archetypes)
     - ☑ Add taxonomy support
     - ☑ Add page preview
-- ☐ Media
-    - ☐ Manage content and find media that is orphaned
-        - ☐ Clean orphaned media
+- ☐ Media (and non-markdown files)
+    - ☐ Manage content
+        - ☑ Add and remove files
+        - ☑ Reference and embed files
+        - ☐ Clean orphaned files
     - ☐ Drag + Drop support for writing posts
 - ☐ Taxonomies
     - ☑ Add/remove taxonomies
