@@ -8,8 +8,10 @@ Here's what we have planned for a basic full-featured program.
     - ☑ Edit posts (`/edit/POSTID`)
     - ☑ Delete posts (`/delete/POSTID`)
     - ☑ Admin panel (`/admin/`)
-    - ☐ [PARTIAL] Login Support (default user:password is `root:hunter2`)
-    - ☐ First Run Wizard
+    - ☑ Login Support
+        - Prompts user to change password on first run
+        - Default user:password pair is `root`:`hunter2`
+    - ☐ [PARTIAL] First Run Wizard
     - ☑ Basic site configuration panel (`/config/`)
 - ☐ Themes
     - ☐ Add new themes
@@ -26,7 +28,7 @@ Here's what we have planned for a basic full-featured program.
         - ☑ Add and remove files
         - ☑ Reference and embed files
         - ☐ Clean orphaned files
-    - ☐ Drag + Drop support for writing posts
+    - ☐ Drag + Drop support while writing posts
 - ☐ Taxonomies
     - ☑ Add/remove taxonomies
     - ☐ [PARTIAL] View all taxonomies and their associated posts
@@ -36,6 +38,5 @@ Here's what we have planned for a basic full-featured program.
     - ☑ Support multiple sites
     - ☐ [PARTIAL] each Shim about Archetypes and <s>Taxonomies</s>
 - ☐ UI
-    - ☐ [PARTIAL] Make CSS pretty and not as ugly as sin
-    - ☐ Be HTML5 compliant (not tested)
-    - ☐ Support mobile (not tested yet)
+    - ☑ Make CSS pretty
+    - ☑ [UNTESTED] Support mobile
